@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Elena 👋
 
-<!--
-**elenaguinon/elenaguinon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Learning and creating with data and the web. I work in BI, fan of tech and sports 🚀**
 
-Here are some ideas to get you started:
+------------------------------------------------------------------------
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+Curious developer studying Web Application Development and Applied Data Science. I work in my company's Business Intelligence department and enjoy turning data into insights. Always learning and building small projects that mix web and data.
+
+## Skills
+
+-   Web development fundamentals (HTML, CSS, JavaScript)
+-   Data analysis & visualization
+-   SQL & BI tools
+-   Python (data libraries)
+-   Version control (Git)
+
+## Contact
+
+Open to collaborate and learn — feel free to connect via GitHub.
